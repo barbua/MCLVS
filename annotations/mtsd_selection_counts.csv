@@ -1,0 +1,25 @@
+stage,train,val
+img official split,36589,5320
+img with any speed-limit sign,5443,799
+img with a 30-class sign,4999,730
+img signal (>=1 eligible),2184,323
+"img excluded: speed-limit signs, none eligible",3259,476
+  of these with a 30-class sign,2815,407
+img EMPTY pool (no speed-limit sign),31146,4521
+box any speed-limit label,6647,969
+box in the 30 classes,6089,881
+box ignored: clean but <20 px,3022,421
+  of these <12 px,1592,234
+box dropped: not one of the 30 classes,558,88
+img used EMPTY,2184,323
+  EMPTY reused from the 3-class task,811,117
+  EMPTY without any annotated sign,7,1
+img without any annotated sign,119,12
+box eligible,2508,366
+box ignored inside signal images,232,38
+img used signal,2184,323
+  flag occluded,259,39
+box ignored: visibility flag,559,94
+  flagged and also <20 px,345,57
+  flag dummy,264,50
+  flag out-of-frame,46,8

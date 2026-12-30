@@ -1,0 +1,21 @@
+{
+ "model": "dense",
+ "split": "splits/mtsd_sp4",
+ "training": {
+  "trunk": "yolov8s",
+  "trunk_weights": "weights/yolo/yolov8s.pt",
+  "patch": 192,
+  "samples": 16,
+  "select_T": 0.5,
+  "data": "data/mtsd",
+  "epochs": 60,
+  "batch_size": 8,
+  "lr": 0.0003,
+  "seed": 0,
+  "zoom_max": 1.6,
+  "eval_every": 10
+ },
+ "checkpoint": "weights_e030.pt",
+ "epoch": 30,
+ "heldout_mAP50": 0.9529671525184079
+}

@@ -1,0 +1,66 @@
+{
+ "mc mc@128": {
+  "model": "mc",
+  "checkpoint": "weights_e020.pt",
+  "config": "mc@128",
+  "T": 1.0,
+  "mAP50": 0.8786412920448324,
+  "tau": 0.7311009897460937
+ },
+ "mc mc@256": {
+  "model": "mc",
+  "checkpoint": "weights_e020.pt",
+  "config": "mc@256",
+  "T": 1.0,
+  "mAP50": 0.8982440989260249,
+  "tau": 0.7311009897460937
+ },
+ "mc mc@512": {
+  "model": "mc",
+  "checkpoint": "weights_e015.pt",
+  "config": "mc@512",
+  "T": 1.0,
+  "mAP50": 0.9132485555518882,
+  "tau": 0.6194788350334167
+ },
+ "mc top@512": {
+  "model": "mc",
+  "checkpoint": "weights_e033.pt",
+  "config": "top@512",
+  "T": 1.0,
+  "mAP50": 0.9448034857122936,
+  "tau": 0.9542150630226135
+ },
+ "mc top@2048": {
+  "model": "mc",
+  "checkpoint": "weights_e033.pt",
+  "config": "top@2048",
+  "T": 2.0,
+  "mAP50": 0.9445808929077029,
+  "tau": 0.9615335001220703
+ },
+ "dense all": {
+  "model": "dense",
+  "checkpoint": "weights_e030.pt",
+  "config": "all",
+  "T": 0.0,
+  "mAP50": 0.9458087559591685,
+  "tau": 0.37921710150146487
+ },
+ "yolov8s all": {
+  "model": "yolov8s",
+  "checkpoint": "weights/epoch60.pt",
+  "config": "all",
+  "T": 0.0,
+  "mAP50": 0.9721646821289143,
+  "tau": 0.6324844493141174
+ },
+ "yolov8n all": {
+  "model": "yolov8n",
+  "checkpoint": "weights/epoch70.pt",
+  "config": "all",
+  "T": 0.0,
+  "mAP50": 0.9657033178349496,
+  "tau": 0.5833439959754944
+ }
+}

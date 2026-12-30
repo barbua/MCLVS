@@ -1,0 +1,28 @@
+{
+ "model": "mc",
+ "split": "splits/mtsd_sp4",
+ "training": {
+  "trunk": "yolov8s_frozen",
+  "trunk_weights": "weights/yolo/yolov8s.pt",
+  "patch": 192,
+  "samples": 16,
+  "select_T": 0.5,
+  "data": "data/mtsd",
+  "epochs": 60,
+  "batch_size": 8,
+  "lr": 0.0003,
+  "seed": 0,
+  "zoom_max": 1.6,
+  "eval_every": 10
+ },
+ "T": 1.0,
+ "heldout_mAP50_by_T": {
+  "1.0": 0.9096865308024379,
+  "0.5": 0.9002590511515458,
+  "0.33": 0.8877241861860232,
+  "0.25": 0.8832863403611267
+ },
+ "checkpoint": "weights_e050.pt",
+ "epoch": 50,
+ "heldout_mAP50": 0.9011229635155917
+}

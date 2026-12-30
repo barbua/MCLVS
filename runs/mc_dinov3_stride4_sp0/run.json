@@ -1,0 +1,28 @@
+{
+ "model": "mc",
+ "split": "splits/mtsd_sp0",
+ "training": {
+  "trunk": "dinov3_stride4",
+  "trunk_weights": null,
+  "patch": 192,
+  "samples": 16,
+  "select_T": 0.5,
+  "data": "data/mtsd",
+  "epochs": 60,
+  "batch_size": 8,
+  "lr": 0.0003,
+  "seed": 0,
+  "zoom_max": 1.6,
+  "eval_every": 10
+ },
+ "T": 0.5,
+ "heldout_mAP50_by_T": {
+  "1.0": 0.771477210302884,
+  "0.5": 0.8642266033191348,
+  "0.33": 0.8531548330782781,
+  "0.25": 0.8554681522089969
+ },
+ "checkpoint": "weights_e060.pt",
+ "epoch": 60,
+ "heldout_mAP50": 0.8564955131441769
+}

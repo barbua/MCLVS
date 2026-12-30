@@ -1,0 +1,21 @@
+{
+ "model": "mc",
+ "split": "data/tt100k/split",
+ "training": {
+  "trunk": "yolov8s",
+  "trunk_weights": "weights/yolo/yolov8s.pt",
+  "patch": 192,
+  "samples": 16,
+  "select_T": 0.5,
+  "data": "data/tt100k/images",
+  "epochs": 33,
+  "batch_size": 8,
+  "lr": 0.0003,
+  "seed": 0,
+  "zoom_max": 1.6,
+  "eval_every": 5
+ },
+ "checkpoint": "weights_e033.pt",
+ "heldout_mAP50": 0.9448034857122936,
+ "T": 1.0
+}

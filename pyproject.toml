@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mclvs"
+version = "1.0.0"
+description = "Small speed-limit sign detection with a learned distribution over position and scale"
+requires-python = ">=3.11"
+license = "AGPL-3.0-only"
+license-files = ["LICENSE"]
+
+[tool.setuptools]
+packages = ["mclvs"]
+
+[tool.setuptools.package-data]
+mclvs = ["dc_yolov8s.yaml"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "W"]
+ignore = ["B905", "E402", "E731"]

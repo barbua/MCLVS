@@ -1,0 +1,8 @@
+# Versions used for the paper, with Python 3.14
+torch==2.16.0
+torchvision==0.29.2
+ultralytics==8.4.251
+numpy==2.5.5
+pillow==13.0.0
+requests==2.34.2          # scripts/data/fetch_mtsd.py
+nvidia-ml-py==13.620.70   # scripts/measure_cost.py --energy

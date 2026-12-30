@@ -1,0 +1,22 @@
+{
+ "model": "hybrid",
+ "split": "splits/mtsd_sp2",
+ "training": {
+  "trunk": "yolov8s",
+  "trunk_weights": "weights/yolo/yolov8s.pt",
+  "patch": 192,
+  "samples": 16,
+  "select_T": 0.5,
+  "data": "data/mtsd",
+  "epochs": 60,
+  "batch_size": 8,
+  "lr": 0.0003,
+  "seed": 0,
+  "zoom_max": 1.6,
+  "eval_every": 10
+ },
+ "T": 1.0,
+ "checkpoint": "weights_e040.pt",
+ "epoch": 40,
+ "heldout_mAP50": 0.9400725048705776
+}

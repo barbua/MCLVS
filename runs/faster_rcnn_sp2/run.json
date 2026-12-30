@@ -1,0 +1,16 @@
+{
+ "model": "faster_rcnn",
+ "split": "splits/mtsd_sp2",
+ "training": {
+  "data": "../../../data/mtsd",
+  "epochs": 60,
+  "batch_size": 4,
+  "lr": 0.01,
+  "seed": 0,
+  "zoom_max": 1.6,
+  "eval_every": 10
+ },
+ "checkpoint": "weights_e060.pt",
+ "epoch": 60,
+ "heldout_mAP50": 0.9047351912781271
+}

@@ -1,0 +1,20 @@
+{
+ "model": "dense",
+ "split": "data/tt100k/split",
+ "training": {
+  "trunk": "yolov8s",
+  "trunk_weights": "weights/yolo/yolov8s.pt",
+  "patch": 192,
+  "samples": 16,
+  "select_T": 0.5,
+  "data": "data/tt100k/images",
+  "epochs": 33,
+  "batch_size": 8,
+  "lr": 0.0003,
+  "seed": 2,
+  "zoom_max": 1.6,
+  "eval_every": 5
+ },
+ "checkpoint": "weights_e030.pt",
+ "heldout_mAP50": 0.9455785221160925
+}

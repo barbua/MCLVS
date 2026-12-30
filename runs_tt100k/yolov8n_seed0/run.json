@@ -1,0 +1,13 @@
+{
+ "model": "yolo",
+ "split": "data/tt100k/split",
+ "training": {
+  "model": "yolov8n",
+  "freeze": 0,
+  "epochs": 82,
+  "batch_size": 8,
+  "seed": 0
+ },
+ "checkpoint": "weights/epoch70.pt",
+ "heldout_mAP50": 0.9657033178349496
+}
